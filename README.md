@@ -1,5 +1,7 @@
 # @yukas/junee — ジュネー
 
+<p align="center"><img src="assets/logo.svg" alt="Junee — carimbo Bengara com caminho, telhados, lua e nuvem" width="160"></p>
+
 Roteador YuKAS. *Junee* (ジュネー) é a parte distintivamente okinawana de
 道ジュネー (*michi-junē*): no Obon, os jovens percorrem as ruas do povoado
 dançando Eisā e parando de casa em casa. Um roteador faz o mesmo com rotas:
@@ -103,6 +105,8 @@ MIT © YuKAS
 ---
 
 # @yukas/junee — ジュネー (English)
+
+<p align="center"><img src="assets/logo.svg" alt="Junee — Bengara stamp with path, rooftops, moon and cloud" width="160"></p>
 
 YuKAS router. *Junee* (ジュネー) is the distinctively Okinawan part of
 道ジュネー (*michi-junē*): during Obon, young people walk the village

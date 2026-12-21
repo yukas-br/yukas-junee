@@ -46,7 +46,7 @@ do `@yukas/design-system`:
    (`v0.1.1` com um `fix:` real) publicado via OIDC; **revogar o token
    bypass** e remover o secret `NPM_TOKEN`.
 
-### 5. Integração no Kakeibo (v0.2.0 do app)
+### 5. Integração no app consumidor
 Trocar as abas por rotas Junee (`/pt/resumo`, `/en/summary`, estado do
 simulador na query, permissões admin/esposa com Zitadel), consumindo
 `@yukas/junee` do npm — sem cópia local.

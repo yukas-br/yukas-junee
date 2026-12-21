@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createRouter, defineRoutes, MemoryHistory, q } from "../src/index.js";
 
-// Rotas do Kakeibo como exemplo real (integração na v0.2.0 do app).
+// Rotas de um app de finanças da família como exemplo real.
 const definition = defineRoutes({
   locales: ["pt", "en"] as const,
   defaultLocale: "pt",

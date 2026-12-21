@@ -1,0 +1,57 @@
+{
+  "name": "@yukas/junee",
+  "version": "0.1.0",
+  "description": "Junee (ジュネー) — roteador YuKAS: rotas traduzidas por locale, estado na URL, permissões com herança e exceção, zero dependências, Lit/Web Components.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./lit": {
+      "types": "./dist/lit.d.ts",
+      "import": "./dist/lit.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test/test/router.test.js",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "router",
+    "routing",
+    "lit",
+    "web-components",
+    "i18n",
+    "yukas"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yukas-br/yukas-junee.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "lit": "^3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "lit": {
+      "optional": true
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "@yukas/junee",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Junee (ジュネー) — roteador YuKAS: rotas traduzidas por locale, estado na URL, permissões com herança e exceção, zero dependências, Lit/Web Components.",
   "type": "module",
   "main": "./dist/index.js",
